@@ -1,0 +1,22 @@
+.wl-page { background: var(--bg); }
+.wl-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(210px,1fr)); gap: 14px; }
+.wl-card { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; display: flex; flex-direction: column; transition: border-color var(--dur), transform var(--dur), box-shadow var(--dur); }
+.wl-card:hover { border-color: var(--line-med); transform: translateY(-3px); box-shadow: var(--shadow-sm); }
+.wl-img-wrap { position: relative; aspect-ratio: 1/1; overflow: hidden; background: var(--bg-raised); }
+.wl-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s var(--ease); }
+.wl-card:hover .wl-img { transform: scale(1.05); }
+.wl-disc { position: absolute; top: 9px; left: 9px; padding: 3px 8px; border-radius: 99px; background: var(--green-bg); color: var(--green); font-size: 0.62rem; font-weight: 700; border: 1px solid var(--green-line); }
+.wl-rm { position: absolute; top: 7px; right: 7px; width: 26px; height: 26px; border-radius: 50%; background: rgba(13,17,23,0.65); backdrop-filter: blur(4px); border: none; color: rgba(232,236,244,0.7); cursor: pointer; font-size: 0.75rem; display: flex; align-items: center; justify-content: center; transition: all var(--dur); }
+.wl-rm:hover { background: var(--red-bg); color: var(--red); }
+.wl-body { padding: 13px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.wl-cat   { font-size: 0.62rem; font-weight: 700; color: var(--brand-soft); text-transform: uppercase; letter-spacing: 0.08em; }
+.wl-name  { font-size: 0.875rem; font-weight: 700; line-height: 1.25; }
+.wl-stars { font-size: 0.78rem; color: var(--amber); }
+.wl-stars small { color: var(--text-3); font-size: 0.7rem; margin-left: 3px; }
+.wl-prices { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.wl-price { font-family: var(--mono); font-size: 0.95rem; font-weight: 700; }
+.wl-orig  { font-size: 0.7rem; color: var(--text-3); text-decoration: line-through; }
+.wl-save  { font-size: 0.68rem; color: var(--green); font-weight: 700; }
+.wl-add-btn { margin-top: auto; width: 100%; padding: 8px 14px; background: var(--brand-dim); color: var(--brand-soft); border: 1px solid var(--brand-border); border-radius: var(--r); font-family: var(--sans); font-size: 0.78rem; font-weight: 600; cursor: pointer; transition: all var(--dur); }
+.wl-add-btn:hover { background: var(--brand); color: #fff; border-color: var(--brand); }
+.wl-add-btn.added { background: var(--green-bg); color: var(--green); border-color: var(--green-line); }

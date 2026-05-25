@@ -1,0 +1,422 @@
+/* ════════════════════════════════════════
+   TERMS & CONDITIONS PAGE
+   ════════════════════════════════════════ */
+
+.tc-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ── Hero banner ── */
+.tc-hero {
+  background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-raised) 100%);
+  border: 1px solid var(--line-med);
+  border-radius: var(--r-xl);
+  padding: 48px 48px 40px;
+  margin-bottom: 36px;
+  position: relative;
+  overflow: hidden;
+}
+
+.tc-hero::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 260px; height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,90,31,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.tc-hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brand-soft);
+  background: var(--brand-dim);
+  border: 1px solid var(--brand-border);
+  padding: 4px 12px;
+  border-radius: 99px;
+  margin-bottom: 16px;
+}
+
+.tc-hero-title {
+  font-family: var(--serif);
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: var(--text);
+  margin-bottom: 10px;
+  line-height: 1.15;
+}
+
+.tc-hero-sub {
+  font-size: 0.92rem;
+  color: var(--text-2);
+  line-height: 1.65;
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+.tc-hero-meta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.tc-meta-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-3);
+  background: var(--bg-hover);
+  border: 1px solid var(--line);
+  padding: 5px 12px;
+  border-radius: 99px;
+}
+
+/* ── Quick nav ── */
+.tc-nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+  padding: 16px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+}
+
+.tc-nav-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  align-self: center;
+  margin-right: 4px;
+  white-space: nowrap;
+}
+
+.tc-nav-btn {
+  padding: 6px 14px;
+  border-radius: 99px;
+  border: 1px solid var(--line-med);
+  background: var(--bg-raised);
+  color: var(--text-2);
+  font-family: var(--sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--dur);
+  white-space: nowrap;
+}
+
+.tc-nav-btn:hover {
+  border-color: var(--brand-border);
+  color: var(--brand-soft);
+  background: var(--brand-dim);
+}
+
+/* ── Section ── */
+.tc-section {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  margin-bottom: 20px;
+  scroll-margin-top: 24px;
+}
+
+.tc-section-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 28px;
+  cursor: pointer;
+  transition: background var(--dur);
+  user-select: none;
+}
+
+.tc-section-head:hover {
+  background: var(--bg-hover);
+}
+
+.tc-section-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--r-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.tc-section-meta {
+  flex: 1;
+}
+
+.tc-section-num {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--text-3);
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.tc-section-title {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.tc-section-chevron {
+  font-size: 0.9rem;
+  color: var(--text-3);
+  transition: transform 0.22s var(--ease);
+  flex-shrink: 0;
+}
+
+.tc-section-chevron.open {
+  transform: rotate(180deg);
+}
+
+.tc-section-body {
+  padding: 0 28px 24px;
+  border-top: 1px solid var(--line-low);
+}
+
+/* ── Text ── */
+.tc-p {
+  font-size: 0.88rem;
+  color: var(--text-2);
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.tc-p:last-child { margin-bottom: 0; }
+
+.tc-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tc-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: var(--text-2);
+  line-height: 1.6;
+}
+
+.tc-list li::before {
+  content: '→';
+  color: var(--brand);
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ── Highlight boxes ── */
+.tc-highlight {
+  border-radius: var(--r-md);
+  padding: 14px 18px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.86rem;
+  line-height: 1.65;
+}
+
+.tc-highlight.warn {
+  background: var(--amber-bg);
+  border: 1px solid var(--amber-line);
+  color: var(--amber);
+}
+
+.tc-highlight.info {
+  background: var(--blue-bg);
+  border: 1px solid var(--blue-line);
+  color: var(--blue);
+}
+
+.tc-highlight.danger {
+  background: var(--red-bg);
+  border: 1px solid var(--red-line);
+  color: var(--red);
+}
+
+.tc-highlight.success {
+  background: var(--green-bg);
+  border: 1px solid var(--green-line);
+  color: var(--green);
+}
+
+.tc-highlight-ico { flex-shrink: 0; font-size: 1.1rem; }
+
+/* ── Wallet rules table ── */
+.tc-rules-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.tc-rule-card {
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tc-rule-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.tc-rule-val {
+  font-family: var(--mono);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.tc-rule-note {
+  font-size: 0.72rem;
+  color: var(--text-3);
+}
+
+/* ── Tax example box ── */
+.tc-tax-example {
+  background: var(--bg-raised);
+  border: 1px solid var(--line-med);
+  border-left: 4px solid var(--amber);
+  border-radius: var(--r-md);
+  padding: 16px 18px;
+  margin-bottom: 14px;
+}
+
+.tc-tax-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 10px;
+}
+
+.tc-tax-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.84rem;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--line-low);
+}
+
+.tc-tax-row:last-child { border-bottom: none; }
+
+.tc-tax-row.total {
+  margin-top: 4px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line-med);
+  border-bottom: none;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.tc-tax-val {
+  font-family: var(--mono);
+  font-weight: 600;
+  color: var(--text-2);
+}
+
+.tc-tax-val.amber { color: var(--amber); }
+.tc-tax-val.red   { color: var(--red);   }
+.tc-tax-val.green { color: var(--green); }
+
+/* ── Footer ── */
+.tc-footer {
+  text-align: center;
+  padding: 32px 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+  margin-top: 8px;
+}
+
+.tc-footer-title {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.tc-footer-sub {
+  font-size: 0.84rem;
+  color: var(--text-2);
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.tc-footer-contact {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.tc-contact-pill {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 18px;
+  border-radius: 99px;
+  background: var(--bg-raised);
+  border: 1px solid var(--line-med);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: all var(--dur);
+  text-decoration: none;
+}
+
+.tc-contact-pill:hover {
+  border-color: var(--brand-border);
+  color: var(--brand-soft);
+  background: var(--brand-dim);
+  text-decoration: none;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .tc-hero { padding: 28px 22px; }
+  .tc-hero-title { font-size: 1.7rem; }
+  .tc-section-head { padding: 16px 18px; }
+  .tc-section-body { padding: 0 18px 20px; }
+  .tc-rules-grid { grid-template-columns: 1fr; }
+}

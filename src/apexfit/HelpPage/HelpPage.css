@@ -1,0 +1,105 @@
+.hp-page { background: var(--bg); }
+
+/* Hero */
+.hp-hero {
+  display: flex; align-items: center; gap: 20px;
+  background: linear-gradient(135deg, var(--brand-dim), var(--blue-bg));
+  border: 1px solid var(--brand-border); border-radius: var(--r-xl);
+  padding: 28px 32px; margin-bottom: 28px; flex-wrap: wrap;
+}
+.hp-hero-icon { font-size: 3rem; flex-shrink: 0; }
+.hp-hero-text { flex: 1; min-width: 200px; }
+.hp-hero-title { font-family: var(--serif); font-size: 1.6rem; font-weight: 800; margin-bottom: 6px; }
+.hp-hero-sub   { font-size: 0.92rem; color: var(--text-2); line-height: 1.5; }
+.hp-hero-contact { display: flex; flex-direction: column; gap: 8px; flex-shrink: 0; }
+.hp-contact-item { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--text-2); background: var(--bg-card); border: 1px solid var(--line-med); border-radius: var(--r); padding: 8px 14px; }
+
+/* FAQ */
+.hp-faq-wrap { display: flex; flex-direction: column; gap: 20px; }
+.hp-cat-row  { display: flex; gap: 8px; flex-wrap: wrap; }
+.hp-cat-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 16px; border-radius: 22px;
+  background: var(--bg-card); border: 1px solid var(--line-med);
+  color: var(--text-2); font-family: var(--sans); font-size: 0.85rem; font-weight: 600;
+  cursor: pointer; transition: all var(--dur);
+}
+.hp-cat-btn:hover { border-color: var(--brand); color: var(--brand); }
+.hp-cat-btn.on { background: var(--brand-dim); border-color: var(--brand-border); color: var(--brand-soft); font-weight: 800; }
+
+.hp-faq-list { display: flex; flex-direction: column; gap: 8px; }
+.hp-faq-item {
+  background: var(--bg-card); border: 1px solid var(--line-med);
+  border-radius: var(--r-lg); overflow: hidden; cursor: pointer;
+  transition: border-color var(--dur), box-shadow var(--dur);
+}
+.hp-faq-item:hover { border-color: var(--brand-border); }
+.hp-faq-item.open  { border-color: var(--brand-border); box-shadow: 0 4px 20px rgba(255,90,31,0.08); }
+.hp-faq-q {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 18px 22px; font-weight: 700; font-size: 0.97rem;
+}
+.hp-faq-arrow { font-size: 0.72rem; color: var(--text-3); flex-shrink: 0; transition: color var(--dur); }
+.hp-faq-item.open .hp-faq-arrow { color: var(--brand); }
+.hp-faq-a {
+  padding: 0 22px 18px; font-size: 0.9rem; color: var(--text-2);
+  line-height: 1.7; border-top: 1px solid var(--line-low);
+  padding-top: 14px;
+}
+
+.hp-still-need {
+  text-align: center; padding: 48px 24px;
+  background: var(--bg-card); border: 1px solid var(--line-med);
+  border-radius: var(--r-xl);
+}
+.hp-still-icon  { font-size: 3rem; margin-bottom: 14px; }
+.hp-still-title { font-family: var(--serif); font-size: 1.4rem; font-weight: 800; margin-bottom: 8px; }
+.hp-still-sub   { font-size: 0.9rem; color: var(--text-2); max-width: 380px; margin: 0 auto 20px; line-height: 1.6; }
+
+/* Ticket form */
+.hp-ticket-wrap { display: flex; flex-direction: column; gap: 20px; }
+.hp-ticket-card { display: flex; flex-direction: column; }
+.hp-char-count  { font-size: 0.75rem; color: var(--text-3); margin-top: 4px; }
+.hp-demo-alert {
+  background: var(--amber-bg); border: 1px solid var(--amber-line);
+  border-radius: var(--r); padding: 14px 18px;
+  font-size: 0.9rem; color: var(--amber); font-weight: 600;
+}
+
+/* Common queries */
+.hp-common-wrap  { background: var(--bg-card); border: 1px solid var(--line-med); border-radius: var(--r-xl); padding: 24px; }
+.hp-common-title { font-family: var(--serif); font-size: 1.1rem; font-weight: 800; margin-bottom: 18px; }
+.hp-common-grid  { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; }
+@media(max-width:900px) { .hp-common-grid { grid-template-columns: repeat(2,1fr); } }
+@media(max-width:560px) { .hp-common-grid { grid-template-columns: 1fr; } }
+.hp-common-card {
+  background: var(--bg); border: 1px solid var(--line-low);
+  border-radius: var(--r-lg); padding: 16px; cursor: pointer;
+  transition: all var(--dur); display: flex; flex-direction: column; gap: 6px;
+}
+.hp-common-card:hover { border-color: var(--brand-border); background: var(--brand-dim); }
+.hp-common-icon { font-size: 1.6rem; }
+.hp-common-t    { font-weight: 700; font-size: 0.9rem; }
+.hp-common-a    { font-size: 0.8rem; color: var(--text-2); line-height: 1.5; }
+.hp-common-link { font-size: 0.75rem; color: var(--brand); font-weight: 700; margin-top: 4px; }
+
+/* My tickets */
+.hp-ticket-list { display: flex; flex-direction: column; gap: 14px; }
+.hp-ticket-item {
+  background: var(--bg-card); border: 1px solid var(--line-med);
+  border-radius: var(--r-xl); padding: 22px; display: flex; flex-direction: column; gap: 10px;
+  transition: border-color var(--dur);
+}
+.hp-ticket-item.resolved { border-color: var(--green-line); opacity: 0.85; }
+.hp-ticket-top    { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.hp-ticket-id     { font-family: var(--mono); font-size: 0.82rem; color: var(--text-3); }
+.hp-ticket-status.open     { color: var(--amber); background: var(--amber-bg); border: 1px solid var(--amber-line); padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 700; }
+.hp-ticket-status.resolved { color: var(--green); background: var(--green-bg);  border: 1px solid var(--green-line); padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 700; }
+.hp-ticket-cat    { color: var(--purple); background: var(--purple-bg); border: 1px solid var(--purple-line); padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 700; }
+.hp-ticket-date   { font-size: 0.78rem; color: var(--text-3); margin-left: auto; }
+.hp-ticket-subject{ font-weight: 800; font-size: 1rem; }
+.hp-ticket-body   { font-size: 0.9rem; color: var(--text-2); line-height: 1.6; }
+.hp-ticket-reply  { background: var(--green-bg); border: 1px solid var(--green-line); border-radius: var(--r); padding: 14px 16px; }
+.hp-reply-label   { font-size: 0.78rem; font-weight: 800; color: var(--green); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
+.hp-reply-text    { font-size: 0.9rem; color: var(--text-2); line-height: 1.6; }
+.hp-reply-date    { font-size: 0.75rem; color: var(--text-3); margin-top: 6px; }

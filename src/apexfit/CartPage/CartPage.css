@@ -1,0 +1,71 @@
+.cp-page { background: var(--bg); }
+.cp-grid { display: grid; grid-template-columns: 1fr 380px; gap: 20px; align-items: start; }
+.cp-item { display: flex; gap: 14px; padding: 16px; background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--r-lg); transition: all var(--dur); margin-bottom: 10px; }
+.cp-item:hover { border-color: var(--line-med); }
+.cp-img { width: 72px; height: 72px; border-radius: var(--r-md); object-fit: cover; flex-shrink: 0; }
+.cp-info { flex: 1; }
+.cp-name { font-size: 0.88rem; font-weight: 700; margin-bottom: 3px; }
+.cp-cat  { font-size: 0.66rem; color: var(--brand-soft); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
+.cp-qty-row { display: flex; align-items: center; gap: 8px; }
+.cp-qty-btn { width: 26px; height: 26px; border-radius: 50%; background: var(--bg-raised); border: 1px solid var(--line-med); color: var(--text); cursor: pointer; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; transition: all var(--dur); }
+.cp-qty-btn:hover { background: var(--brand); color: #fff; border-color: var(--brand); }
+.cp-qty { font-family: var(--mono); font-size: 0.88rem; font-weight: 700; min-width: 24px; text-align: center; }
+.cp-item-right { display: flex; flex-direction: column; align-items: flex-end; justify-content: space-between; flex-shrink: 0; }
+.cp-item-price { font-family: var(--mono); font-size: 1rem; font-weight: 700; }
+.cp-del-btn { background: none; border: none; color: var(--text-3); cursor: pointer; font-size: 0.9rem; padding: 4px 6px; border-radius: var(--r-sm); transition: all var(--dur); }
+.cp-del-btn:hover { color: var(--red); background: var(--red-bg); }
+.cp-summary { background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--r-xl); padding: 24px; position: sticky; top: 20px; }
+.cp-sum-title { font-family: var(--serif); font-size: 1.1rem; font-weight: 700; margin-bottom: 18px; }
+.cp-sum-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.84rem; margin-bottom: 10px; }
+.cp-sum-row.total { font-size: 1rem; font-weight: 700; padding-top: 10px; border-top: 1px solid var(--line); }
+.cp-sum-row.total .cp-sum-val { font-family: var(--mono); font-size: 1.15rem; color: var(--green); }
+.cp-coupon { display: flex; gap: 8px; margin-bottom: 16px; }
+.cp-coupon input { flex: 1; }
+.cp-checkout-btn { width: 100%; padding: 14px; background: var(--brand); border: none; border-radius: var(--r-md); color: #fff; font-family: var(--serif); font-size: 1rem; font-weight: 800; cursor: pointer; transition: all var(--dur); margin-bottom: 10px; }
+.cp-checkout-btn:hover { background: var(--brand-soft); transform: translateY(-2px); box-shadow: 0 6px 24px rgba(255,90,31,0.35); }
+.cp-sum-perks { display: flex; flex-direction: column; gap: 5px; }
+.cp-sum-perk { font-size: 0.73rem; color: var(--text-2); display: flex; align-items: center; gap: 6px; }
+@media(max-width:860px){.cp-grid{grid-template-columns:1fr}}
+
+/* Payment method selection */
+.cp-pay-section { margin-top: 20px; background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--r-xl); padding: 20px; }
+.cp-pay-title { font-family: var(--serif); font-size: 1rem; font-weight: 700; margin-bottom: 14px; }
+.cp-pay-grid  { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cp-pay-card {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 14px; background: var(--bg-raised); border: 1.5px solid var(--line);
+  border-radius: var(--r-md); cursor: pointer; transition: all 0.15s ease;
+}
+.cp-pay-card:hover { border-color: var(--line-med); }
+.cp-pay-card.on { border-color: var(--pm-color, var(--brand)); background: var(--bg-hover); box-shadow: 0 0 0 3px rgba(255,90,31,0.08); }
+.cp-pay-ico  { font-size: 1.2rem; flex-shrink: 0; }
+.cp-pay-info { flex: 1; }
+.cp-pay-name { font-size: 0.78rem; font-weight: 700; }
+.cp-pay-sub  { font-size: 0.62rem; color: var(--text-3); margin-top: 1px; }
+.cp-pay-check { color: var(--green); font-size: 0.9rem; font-weight: 700; margin-left: auto; flex-shrink: 0; }
+
+/* Card preview */
+.cp-card-preview { background: linear-gradient(135deg, #1a2744, #0d1628); border-radius: 14px; padding: 20px 22px; margin-bottom: 16px; border: 1px solid rgba(96,165,250,0.2); }
+.cp-card-num  { font-family: var(--mono); font-size: 1.1rem; font-weight: 700; color: #fff; letter-spacing: 0.2em; margin-bottom: 14px; }
+.cp-card-row  { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 0.7rem; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 0.1em; }
+
+/* Bank btn */
+.cp-bank-btn { padding: 8px 12px; border-radius: var(--r-sm); border: 1px solid var(--line-med); background: var(--bg-raised); color: var(--text-2); font-size: 0.76rem; font-weight: 600; cursor: pointer; transition: all 0.15s; font-family: var(--sans); }
+.cp-bank-btn.on { background: var(--blue-bg); color: var(--blue); border-color: var(--blue-line); }
+.cp-bank-btn:hover:not(.on) { border-color: var(--blue-line); color: var(--blue); }
+
+/* EMI card */
+.cp-emi-card { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; background: var(--bg-raised); border: 1.5px solid var(--line); border-radius: var(--r-md); cursor: pointer; transition: all 0.15s; }
+.cp-emi-card.on { border-color: var(--green); background: var(--green-bg); }
+.cp-emi-card:hover { border-color: var(--line-med); }
+
+/* UPI apps */
+.cp-upi-apps { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 8px 0; }
+.cp-upi-btn { padding: 9px 12px; border-radius: var(--r-md); border: 1px solid var(--line-med); background: var(--bg-raised); color: var(--text-2); cursor: pointer; font-size: 0.8rem; font-weight: 600; transition: all 0.15s; font-family: var(--sans); display: flex; align-items: center; gap: 6px; }
+.cp-upi-btn:hover { border-color: var(--brand-border); color: var(--brand-soft); }
+
+/* Demo banner reuse */
+.wp-demo-banner { background: var(--amber-bg); border: 1px solid var(--amber-line); border-radius: var(--r-lg); padding: 12px 18px; font-size: 0.8rem; color: var(--amber); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.wp-demo-banner a { color: var(--brand); font-weight: 700; text-decoration: underline; cursor: pointer; }
+
+@media(max-width:640px){ .cp-pay-grid { grid-template-columns: 1fr; } }

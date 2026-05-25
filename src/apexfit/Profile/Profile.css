@@ -1,0 +1,365 @@
+/* ══════════════════════════════════════
+   PROFILE PAGE — v10 Final
+   ══════════════════════════════════════ */
+
+.pr-page {
+  background: var(--bg);
+}
+
+/* ── Demo Alert ── */
+.pr-demo-alert {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--amber-bg);
+  border: 1px solid var(--amber-line);
+  border-radius: var(--r-md);
+  padding: 14px 18px;
+  font-size: 0.9rem;
+  color: var(--amber);
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+/* ── Hero Card ── */
+.pr-hero {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+  padding: 28px 30px;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.pr-avatar-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.pr-avatar {
+  width: 76px;
+  height: 76px;
+  background: linear-gradient(135deg, var(--brand) 0%, var(--purple) 100%);
+  border-radius: var(--r-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--serif);
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: white;
+  box-shadow: 0 6px 24px rgba(255, 90, 31, 0.35);
+}
+
+.pr-level-badge {
+  position: absolute;
+  bottom: -7px;
+  right: -7px;
+  background: var(--amber);
+  color: var(--bg);
+  font-size: 0.65rem;
+  font-weight: 900;
+  padding: 3px 8px;
+  border-radius: 100px;
+  border: 2.5px solid var(--bg-card);
+  font-family: var(--mono);
+}
+
+.pr-hero-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.pr-hero-name {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.pr-hero-handle-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.pr-handle {
+  font-size: 0.88rem;
+  color: var(--text-2);
+  font-weight: 500;
+}
+
+/* Level progress bar is in JSX */
+
+/* Quick stats */
+.pr-hero-stats {
+  display: flex;
+  gap: 0;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.pr-hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 18px 8px 0;
+  margin-right: 18px;
+  border-right: 1px solid var(--line-med);
+}
+
+.pr-hero-stat:last-child {
+  border-right: none;
+}
+
+.pr-hero-stat-val {
+  font-family: var(--mono);
+  font-size: 1.1rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.pr-hero-stat-lbl {
+  font-size: 0.72rem;
+  color: var(--text-3);
+  font-weight: 600;
+}
+
+/* ── Detail rows ── */
+.pr-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  gap: 10px;
+}
+
+.pr-detail-row:last-child {
+  border-bottom: none;
+}
+
+.pr-detail-lbl {
+  font-size: 0.82rem;
+  color: var(--text-3);
+  font-weight: 600;
+}
+
+.pr-detail-val {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: right;
+}
+
+/* ── Mission grid ── */
+.pr-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+}
+
+.pr-mission-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 13px 8px;
+  background: var(--bg-raised);
+  border: 1.5px solid var(--line-med);
+  border-radius: var(--r-md);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: all 0.16s var(--ease);
+  position: relative;
+  text-align: center;
+}
+
+.pr-mission-btn:hover {
+  border-color: var(--line-hi);
+  color: var(--text);
+}
+
+.pr-mission-btn.active {
+  background: var(--brand-dim);
+  border-color: var(--brand);
+  color: var(--brand-soft);
+}
+
+.pr-mission-check {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 18px;
+  height: 18px;
+  background: var(--brand);
+  color: white;
+  border-radius: 50%;
+  font-size: 0.65rem;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Badges ── */
+.pr-badges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.pr-badge-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 18px 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  text-align: center;
+  transition: all 0.18s var(--ease);
+}
+
+.pr-badge-card.earned {
+  border-color: var(--amber-line);
+  box-shadow: 0 0 0 1px var(--amber-bg);
+}
+
+.pr-badge-card.earned:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.pr-badge-ico {
+  font-size: 1.8rem;
+}
+
+.pr-badge-name {
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.pr-badge-desc {
+  font-size: 0.7rem;
+  color: var(--text-3);
+  line-height: 1.3;
+}
+
+/* ── Danger Zone ── */
+.pr-danger-zone {
+  border-color: var(--red-line) !important;
+}
+
+.pr-danger-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  background: var(--red-bg);
+  border: 1px solid var(--red-line);
+  border-radius: var(--r-md);
+  flex-wrap: wrap;
+}
+
+/* ── Delete Account Modal ── */
+.pr-del-modal {
+  max-width: 440px;
+}
+
+.pr-del-warning {
+  background: var(--red-bg);
+  border: 1px solid var(--red-line);
+  border-radius: var(--r-md);
+  padding: 14px 16px;
+  margin-bottom: 18px;
+}
+
+.pr-del-warning-title {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--red);
+  margin-bottom: 10px;
+}
+
+.pr-del-warning-item {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  font-size: 0.82rem;
+  color: var(--text-2);
+  padding: 4px 0;
+}
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+  .pr-hero {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .pr-hero-name {
+    font-size: 1.3rem;
+  }
+
+  .pr-avatar {
+    width: 64px;
+    height: 64px;
+    font-size: 1.8rem;
+  }
+
+  .pr-hero-stats {
+    gap: 0;
+  }
+
+  .pr-hero-stat {
+    padding: 6px 12px 6px 0;
+    margin-right: 12px;
+  }
+
+  .pr-hero-stat-val {
+    font-size: 0.95rem;
+  }
+
+  .pr-mission-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pr-badges-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .pr-badge-card {
+    padding: 14px 8px;
+  }
+
+  .pr-badge-ico {
+    font-size: 1.5rem;
+  }
+
+  .pr-danger-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pr-danger-item .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .pr-badges-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
